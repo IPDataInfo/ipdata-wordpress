@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ipdata/geo",
+	"title": "IPData.info Visitor Geo",
+	"category": "widgets",
+	"icon": "location-alt",
+	"description": "Show the current visitor's country, city, flag and security flags (proxy/VPN/Tor/hosting) resolved via the ipdata.info API.",
+	"keywords": [ "ipdata", "geolocation", "ip", "country", "vpn" ],
+	"version": "1.0.0",
+	"textdomain": "ipdatainfo",
+	"attributes": {
+		"showCountry": {
+			"type": "boolean",
+			"default": true
+		},
+		"showCity": {
+			"type": "boolean",
+			"default": true
+		},
+		"showFlag": {
+			"type": "boolean",
+			"default": true
+		},
+		"showSecurity": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./assets/js/ipdata-block-editor.js"
+}
